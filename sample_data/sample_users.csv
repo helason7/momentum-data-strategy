@@ -1,0 +1,301 @@
+id,email,first_name,last_name,country,plan_type,signup_date,last_active,lifetime_value,email_opt_in,company,job_title
+user_001,user_001@momentum.io,User1,Lim,Indonesia,Pro,2025-10-01T06:34:35Z,2025-10-13T19:07:35Z,897.24,True,InnoSoft,Data Analyst
+user_002,user_002@momentum.io,User2,Sari,Singapore,Pro,2025-10-05T11:14:45Z,2025-10-10T16:52:26Z,827.09,True,DataEdge,CX Specialist
+user_003,user_003@momentum.io,User3,Lim,Singapore,Enterprise,2025-10-01T10:09:10Z,2025-10-07T18:04:59Z,901.12,True,Momentum,CX Specialist
+user_004,user_004@momentum.io,User4,Wijaya,Singapore,Enterprise,2025-10-05T02:02:38Z,2025-10-09T12:36:38Z,445.44,True,Momentum,CX Specialist
+user_005,user_005@momentum.io,User5,Tan,Singapore,Enterprise,2025-10-01T04:37:48Z,2025-10-02T12:27:17Z,550.46,False,TechSpark,Engineer
+user_006,user_006@momentum.io,User6,Putra,Singapore,Free,2025-10-08T13:07:54Z,2025-10-21T03:43:09Z,776.9,False,Momentum,Product Manager
+user_007,user_007@momentum.io,User7,Wijaya,Singapore,Pro,2025-10-06T22:13:34Z,2025-10-12T22:51:12Z,662.27,True,InnoSoft,CX Specialist
+user_008,user_008@momentum.io,User8,Tan,Singapore,Pro,2025-10-07T22:48:33Z,2025-10-12T16:24:46Z,875.91,True,CloudBridge,CX Specialist
+user_009,user_009@momentum.io,User9,Wijaya,Indonesia,Enterprise,2025-10-07T20:19:10Z,2025-10-15T20:19:18Z,96.55,True,CloudBridge,Engineer
+user_010,user_010@momentum.io,User10,Sari,Indonesia,Pro,2025-10-03T15:30:58Z,2025-10-16T16:08:40Z,1032.84,False,TechSpark,CX Specialist
+user_011,user_011@momentum.io,User11,Sari,Singapore,Free,2025-10-02T20:56:22Z,2025-10-23T02:16:50Z,682.77,False,Momentum,Engineer
+user_012,user_012@momentum.io,User12,Tan,Indonesia,Pro,2025-10-04T15:54:39Z,2025-10-19T02:06:06Z,165.08,True,InnoSoft,Data Analyst
+user_013,user_013@momentum.io,User13,Wijaya,Singapore,Pro,2025-10-02T12:40:52Z,2025-10-19T12:12:29Z,1196.66,False,InnoSoft,Marketer
+user_014,user_014@momentum.io,User14,Wijaya,Indonesia,Pro,2025-10-04T22:32:10Z,2025-10-15T23:21:57Z,910.52,False,Momentum,Data Analyst
+user_015,user_015@momentum.io,User15,Sari,Singapore,Enterprise,2025-10-07T13:51:12Z,2025-10-22T22:02:31Z,1153.28,False,CloudBridge,CX Specialist
+user_016,user_016@momentum.io,User16,Sari,Indonesia,Enterprise,2025-10-01T06:20:07Z,2025-10-13T12:40:26Z,336.94,False,TechSpark,CX Specialist
+user_017,user_017@momentum.io,User17,Tan,Singapore,Pro,2025-10-07T17:49:11Z,2025-10-13T06:57:58Z,709.58,False,CloudBridge,Marketer
+user_018,user_018@momentum.io,User18,Tan,Indonesia,Enterprise,2025-10-03T12:43:51Z,2025-10-23T11:08:09Z,1171.44,True,InnoSoft,Marketer
+user_019,user_019@momentum.io,User19,Tan,Singapore,Free,2025-10-01T02:00:54Z,2025-10-05T04:38:58Z,690.72,True,DataEdge,Engineer
+user_020,user_020@momentum.io,User20,Tan,Indonesia,Pro,2025-10-05T09:43:39Z,2025-10-28T21:01:08Z,410.57,False,Momentum,Data Analyst
+user_021,user_021@momentum.io,User21,Tan,Singapore,Pro,2025-10-02T10:51:05Z,2025-10-18T19:51:10Z,132.66,True,InnoSoft,Marketer
+user_022,user_022@momentum.io,User22,Wijaya,Singapore,Pro,2025-10-05T17:43:06Z,2025-10-25T03:18:47Z,364.94,False,DataEdge,Engineer
+user_023,user_023@momentum.io,User23,Tan,Indonesia,Pro,2025-10-08T01:49:46Z,2025-10-27T16:59:04Z,412.25,True,CloudBridge,Engineer
+user_024,user_024@momentum.io,User24,Putra,Singapore,Free,2025-10-06T11:35:48Z,2025-10-26T05:37:20Z,94.51,False,TechSpark,Product Manager
+user_025,user_025@momentum.io,User25,Tan,Singapore,Free,2025-10-03T08:18:07Z,2025-10-15T02:39:18Z,183.51,True,DataEdge,Engineer
+user_026,user_026@momentum.io,User26,Tan,Indonesia,Free,2025-10-06T06:03:55Z,2025-10-15T10:46:33Z,309.5,True,InnoSoft,Engineer
+user_027,user_027@momentum.io,User27,Tan,Indonesia,Free,2025-10-08T01:16:34Z,2025-10-12T03:18:18Z,914.83,False,TechSpark,Product Manager
+user_028,user_028@momentum.io,User28,Sari,Indonesia,Free,2025-10-01T13:23:57Z,2025-10-28T16:33:10Z,1026.92,False,TechSpark,Data Analyst
+user_029,user_029@momentum.io,User29,Tan,Indonesia,Enterprise,2025-10-07T15:50:16Z,2025-10-12T00:50:45Z,60.02,False,Momentum,Product Manager
+user_030,user_030@momentum.io,User30,Wijaya,Singapore,Free,2025-10-07T02:54:14Z,2025-10-24T18:50:51Z,175.35,True,CloudBridge,Data Analyst
+user_031,user_031@momentum.io,User31,Wijaya,Indonesia,Pro,2025-10-08T23:08:27Z,2025-10-12T09:34:33Z,936.99,False,Momentum,Marketer
+user_032,user_032@momentum.io,User32,Tan,Indonesia,Enterprise,2025-10-08T11:48:42Z,2025-10-25T09:22:41Z,120.08,False,Momentum,CX Specialist
+user_033,user_033@momentum.io,User33,Tan,Singapore,Pro,2025-10-06T20:24:22Z,2025-10-14T18:15:45Z,513.19,False,TechSpark,Product Manager
+user_034,user_034@momentum.io,User34,Lim,Indonesia,Pro,2025-10-03T07:26:30Z,2025-10-25T17:17:10Z,1119.24,True,CloudBridge,Marketer
+user_035,user_035@momentum.io,User35,Tan,Singapore,Free,2025-10-07T00:00:33Z,2025-10-24T12:55:15Z,50.56,False,TechSpark,Engineer
+user_036,user_036@momentum.io,User36,Putra,Indonesia,Free,2025-10-08T05:48:54Z,2025-10-20T04:23:40Z,1190.42,False,CloudBridge,Engineer
+user_037,user_037@momentum.io,User37,Wijaya,Indonesia,Free,2025-10-03T02:57:40Z,2025-10-15T06:39:26Z,62.84,True,Momentum,Marketer
+user_038,user_038@momentum.io,User38,Lim,Singapore,Enterprise,2025-10-03T00:56:34Z,2025-10-19T23:47:29Z,804.74,True,InnoSoft,Data Analyst
+user_039,user_039@momentum.io,User39,Putra,Singapore,Enterprise,2025-10-01T13:46:00Z,2025-10-05T15:31:49Z,587.5,True,Momentum,CX Specialist
+user_040,user_040@momentum.io,User40,Sari,Singapore,Free,2025-10-03T09:45:21Z,2025-10-21T14:09:41Z,706.96,True,CloudBridge,Marketer
+user_041,user_041@momentum.io,User41,Tan,Indonesia,Enterprise,2025-10-03T08:48:44Z,2025-10-20T16:47:05Z,316.41,False,DataEdge,Marketer
+user_042,user_042@momentum.io,User42,Wijaya,Indonesia,Enterprise,2025-10-07T08:55:38Z,2025-10-19T00:00:08Z,622.53,False,CloudBridge,Engineer
+user_043,user_043@momentum.io,User43,Putra,Singapore,Pro,2025-10-01T21:44:52Z,2025-10-14T23:14:34Z,371.45,False,InnoSoft,Product Manager
+user_044,user_044@momentum.io,User44,Tan,Indonesia,Free,2025-10-05T01:38:48Z,2025-10-25T00:58:30Z,498.29,True,TechSpark,Data Analyst
+user_045,user_045@momentum.io,User45,Lim,Indonesia,Free,2025-10-04T23:39:56Z,2025-10-16T11:50:40Z,498.69,True,Momentum,CX Specialist
+user_046,user_046@momentum.io,User46,Wijaya,Indonesia,Free,2025-10-06T21:58:49Z,2025-10-24T21:02:32Z,882.21,True,Momentum,CX Specialist
+user_047,user_047@momentum.io,User47,Putra,Singapore,Pro,2025-10-05T21:53:18Z,2025-10-11T04:57:41Z,897.6,True,TechSpark,Engineer
+user_048,user_048@momentum.io,User48,Putra,Indonesia,Enterprise,2025-10-05T08:27:48Z,2025-10-09T03:37:41Z,1023.31,False,DataEdge,Product Manager
+user_049,user_049@momentum.io,User49,Lim,Singapore,Free,2025-10-05T10:25:20Z,2025-10-11T21:04:19Z,860.82,False,InnoSoft,Product Manager
+user_050,user_050@momentum.io,User50,Tan,Indonesia,Enterprise,2025-10-08T06:24:46Z,2025-10-18T22:00:57Z,306.05,True,Momentum,CX Specialist
+user_051,user_051@momentum.io,User51,Sari,Singapore,Enterprise,2025-10-06T14:50:11Z,2025-10-14T20:39:21Z,357.79,True,TechSpark,Product Manager
+user_052,user_052@momentum.io,User52,Putra,Indonesia,Enterprise,2025-10-02T19:59:24Z,2025-10-26T18:44:55Z,1170.43,False,InnoSoft,Data Analyst
+user_053,user_053@momentum.io,User53,Putra,Singapore,Pro,2025-10-06T11:50:11Z,2025-10-26T20:39:06Z,831.96,True,CloudBridge,Data Analyst
+user_054,user_054@momentum.io,User54,Lim,Indonesia,Enterprise,2025-10-02T18:27:21Z,2025-10-15T16:32:36Z,783.67,True,CloudBridge,Product Manager
+user_055,user_055@momentum.io,User55,Sari,Indonesia,Free,2025-10-07T22:05:25Z,2025-10-17T18:49:24Z,736.95,True,Momentum,Product Manager
+user_056,user_056@momentum.io,User56,Wijaya,Singapore,Enterprise,2025-10-01T07:15:00Z,2025-10-10T20:57:52Z,446.33,True,Momentum,CX Specialist
+user_057,user_057@momentum.io,User57,Tan,Indonesia,Free,2025-10-04T06:07:18Z,2025-10-05T10:13:19Z,793.53,True,InnoSoft,Data Analyst
+user_058,user_058@momentum.io,User58,Lim,Singapore,Free,2025-10-06T21:27:41Z,2025-10-27T03:04:12Z,540.82,False,TechSpark,Marketer
+user_059,user_059@momentum.io,User59,Putra,Indonesia,Enterprise,2025-10-06T12:33:27Z,2025-10-15T08:33:50Z,1050.83,False,DataEdge,Data Analyst
+user_060,user_060@momentum.io,User60,Tan,Indonesia,Pro,2025-10-08T03:53:49Z,2025-10-24T12:46:51Z,95.58,False,Momentum,Data Analyst
+user_061,user_061@momentum.io,User61,Putra,Singapore,Free,2025-10-08T19:22:46Z,2025-10-22T00:56:27Z,52.99,False,CloudBridge,Marketer
+user_062,user_062@momentum.io,User62,Tan,Indonesia,Enterprise,2025-10-05T06:45:07Z,2025-10-15T04:30:49Z,1159.08,True,TechSpark,Product Manager
+user_063,user_063@momentum.io,User63,Tan,Singapore,Enterprise,2025-10-01T01:31:07Z,2025-10-16T20:18:03Z,4.85,True,Momentum,Data Analyst
+user_064,user_064@momentum.io,User64,Wijaya,Indonesia,Free,2025-10-02T12:01:12Z,2025-10-19T05:49:08Z,1042.12,True,Momentum,Engineer
+user_065,user_065@momentum.io,User65,Sari,Indonesia,Enterprise,2025-10-04T19:28:43Z,2025-10-15T14:01:01Z,458.56,True,Momentum,CX Specialist
+user_066,user_066@momentum.io,User66,Putra,Indonesia,Enterprise,2025-10-07T00:55:49Z,2025-10-17T00:27:22Z,863.77,False,DataEdge,CX Specialist
+user_067,user_067@momentum.io,User67,Sari,Indonesia,Pro,2025-10-03T10:14:43Z,2025-10-10T11:13:19Z,639.02,True,DataEdge,CX Specialist
+user_068,user_068@momentum.io,User68,Wijaya,Indonesia,Enterprise,2025-10-04T00:47:23Z,2025-10-16T23:35:57Z,328.03,True,DataEdge,Engineer
+user_069,user_069@momentum.io,User69,Wijaya,Indonesia,Pro,2025-10-08T19:36:31Z,2025-10-17T09:59:17Z,720.01,False,Momentum,CX Specialist
+user_070,user_070@momentum.io,User70,Sari,Indonesia,Free,2025-10-08T18:21:14Z,2025-10-15T14:11:04Z,333.14,True,TechSpark,CX Specialist
+user_071,user_071@momentum.io,User71,Wijaya,Singapore,Enterprise,2025-10-06T09:04:38Z,2025-10-24T13:40:11Z,53.58,True,Momentum,Data Analyst
+user_072,user_072@momentum.io,User72,Wijaya,Singapore,Enterprise,2025-10-07T03:04:49Z,2025-10-11T06:29:54Z,854.99,True,TechSpark,Marketer
+user_073,user_073@momentum.io,User73,Wijaya,Indonesia,Pro,2025-10-02T19:53:09Z,2025-10-09T01:23:33Z,1031.95,False,CloudBridge,CX Specialist
+user_074,user_074@momentum.io,User74,Wijaya,Indonesia,Enterprise,2025-10-04T18:10:01Z,2025-10-19T05:31:22Z,119.91,False,DataEdge,CX Specialist
+user_075,user_075@momentum.io,User75,Tan,Indonesia,Pro,2025-10-04T04:22:36Z,2025-10-27T12:40:31Z,547.67,True,DataEdge,Marketer
+user_076,user_076@momentum.io,User76,Putra,Indonesia,Pro,2025-10-03T20:10:59Z,2025-10-21T08:56:47Z,282.08,False,Momentum,Product Manager
+user_077,user_077@momentum.io,User77,Putra,Indonesia,Pro,2025-10-05T12:03:55Z,2025-10-27T15:29:04Z,515.93,False,DataEdge,Data Analyst
+user_078,user_078@momentum.io,User78,Putra,Indonesia,Enterprise,2025-10-02T00:24:22Z,2025-10-12T18:31:41Z,592.83,True,InnoSoft,Data Analyst
+user_079,user_079@momentum.io,User79,Lim,Singapore,Pro,2025-10-08T21:06:55Z,2025-10-19T07:06:15Z,1143.97,False,CloudBridge,Engineer
+user_080,user_080@momentum.io,User80,Lim,Indonesia,Free,2025-10-02T01:06:41Z,2025-10-28T00:08:29Z,435.79,False,DataEdge,Marketer
+user_081,user_081@momentum.io,User81,Wijaya,Singapore,Free,2025-10-02T09:45:51Z,2025-10-06T23:52:41Z,291.87,True,Momentum,Data Analyst
+user_082,user_082@momentum.io,User82,Sari,Singapore,Enterprise,2025-10-03T20:46:51Z,2025-10-24T23:48:17Z,1069.77,False,Momentum,Data Analyst
+user_083,user_083@momentum.io,User83,Lim,Singapore,Free,2025-10-03T06:22:30Z,2025-10-13T16:53:34Z,943.22,False,CloudBridge,Engineer
+user_084,user_084@momentum.io,User84,Sari,Indonesia,Enterprise,2025-10-05T02:53:59Z,2025-10-11T02:40:57Z,859.67,True,TechSpark,Data Analyst
+user_085,user_085@momentum.io,User85,Tan,Singapore,Free,2025-10-03T03:30:27Z,2025-10-08T20:35:56Z,107.95,True,InnoSoft,CX Specialist
+user_086,user_086@momentum.io,User86,Sari,Singapore,Pro,2025-10-05T06:40:30Z,2025-10-23T08:47:49Z,297.53,True,CloudBridge,Data Analyst
+user_087,user_087@momentum.io,User87,Wijaya,Indonesia,Enterprise,2025-10-05T22:09:31Z,2025-10-11T11:09:11Z,427.4,True,DataEdge,Marketer
+user_088,user_088@momentum.io,User88,Sari,Indonesia,Enterprise,2025-10-05T14:43:24Z,2025-10-25T15:46:41Z,760.89,True,Momentum,Data Analyst
+user_089,user_089@momentum.io,User89,Putra,Singapore,Free,2025-10-02T01:14:20Z,2025-10-11T16:28:36Z,475.44,False,InnoSoft,Data Analyst
+user_090,user_090@momentum.io,User90,Putra,Indonesia,Enterprise,2025-10-03T17:34:31Z,2025-10-08T07:50:13Z,1056.96,True,InnoSoft,Marketer
+user_091,user_091@momentum.io,User91,Putra,Singapore,Free,2025-10-06T10:44:41Z,2025-10-22T22:14:43Z,985.26,True,TechSpark,Engineer
+user_092,user_092@momentum.io,User92,Tan,Singapore,Free,2025-10-04T23:17:30Z,2025-10-09T21:48:47Z,517.41,False,CloudBridge,Data Analyst
+user_093,user_093@momentum.io,User93,Sari,Singapore,Enterprise,2025-10-08T09:07:40Z,2025-10-19T20:23:06Z,432.85,False,InnoSoft,Data Analyst
+user_094,user_094@momentum.io,User94,Wijaya,Singapore,Pro,2025-10-04T09:59:51Z,2025-10-22T22:30:00Z,440.28,False,InnoSoft,Engineer
+user_095,user_095@momentum.io,User95,Lim,Indonesia,Pro,2025-10-03T09:02:27Z,2025-10-16T08:18:15Z,540.33,False,InnoSoft,Engineer
+user_096,user_096@momentum.io,User96,Sari,Singapore,Free,2025-10-08T11:26:31Z,2025-10-28T13:04:53Z,681.94,True,DataEdge,CX Specialist
+user_097,user_097@momentum.io,User97,Lim,Indonesia,Free,2025-10-06T11:49:38Z,2025-10-20T13:56:37Z,775.6,False,Momentum,CX Specialist
+user_098,user_098@momentum.io,User98,Wijaya,Singapore,Enterprise,2025-10-07T19:41:46Z,2025-10-10T02:42:11Z,956.41,False,DataEdge,Data Analyst
+user_099,user_099@momentum.io,User99,Wijaya,Indonesia,Enterprise,2025-10-07T13:40:30Z,2025-10-20T17:48:50Z,727.67,False,TechSpark,Engineer
+user_100,user_100@momentum.io,User100,Tan,Singapore,Enterprise,2025-10-06T01:54:14Z,2025-10-10T07:46:08Z,307.34,False,InnoSoft,Product Manager
+user_101,user_101@momentum.io,User101,Lim,Indonesia,Free,2025-10-04T05:43:37Z,2025-10-20T19:44:03Z,431.21,True,DataEdge,Data Analyst
+user_102,user_102@momentum.io,User102,Sari,Indonesia,Pro,2025-10-05T23:31:12Z,2025-10-18T16:34:01Z,355.46,False,Momentum,Marketer
+user_103,user_103@momentum.io,User103,Putra,Singapore,Enterprise,2025-10-03T11:44:26Z,2025-10-23T12:13:13Z,13.96,True,InnoSoft,CX Specialist
+user_104,user_104@momentum.io,User104,Putra,Indonesia,Free,2025-10-01T17:49:49Z,2025-10-26T11:43:09Z,524.4,True,DataEdge,Product Manager
+user_105,user_105@momentum.io,User105,Tan,Indonesia,Free,2025-10-05T22:56:04Z,2025-10-19T22:18:12Z,260.53,True,CloudBridge,Engineer
+user_106,user_106@momentum.io,User106,Tan,Singapore,Enterprise,2025-10-01T20:08:42Z,2025-10-19T17:39:19Z,117.07,False,InnoSoft,Engineer
+user_107,user_107@momentum.io,User107,Lim,Indonesia,Free,2025-10-06T01:21:22Z,2025-10-25T23:54:39Z,1039.27,True,DataEdge,CX Specialist
+user_108,user_108@momentum.io,User108,Lim,Indonesia,Free,2025-10-06T20:40:23Z,2025-10-12T07:40:55Z,177.59,False,TechSpark,Marketer
+user_109,user_109@momentum.io,User109,Wijaya,Indonesia,Enterprise,2025-10-01T14:27:49Z,2025-10-27T23:22:15Z,333.43,True,CloudBridge,Data Analyst
+user_110,user_110@momentum.io,User110,Putra,Indonesia,Pro,2025-10-01T21:45:51Z,2025-10-02T23:54:34Z,82.02,True,InnoSoft,Product Manager
+user_111,user_111@momentum.io,User111,Sari,Indonesia,Free,2025-10-04T14:31:18Z,2025-10-19T18:48:44Z,470.29,True,InnoSoft,Engineer
+user_112,user_112@momentum.io,User112,Sari,Indonesia,Pro,2025-10-06T09:13:18Z,2025-10-20T13:04:51Z,347.86,True,TechSpark,CX Specialist
+user_113,user_113@momentum.io,User113,Sari,Singapore,Enterprise,2025-10-05T11:18:25Z,2025-10-08T04:41:03Z,233.7,True,InnoSoft,CX Specialist
+user_114,user_114@momentum.io,User114,Wijaya,Indonesia,Pro,2025-10-07T12:56:07Z,2025-10-22T22:05:44Z,822.9,True,DataEdge,CX Specialist
+user_115,user_115@momentum.io,User115,Sari,Singapore,Enterprise,2025-10-06T14:04:56Z,2025-10-14T06:13:52Z,1095.06,True,DataEdge,Product Manager
+user_116,user_116@momentum.io,User116,Sari,Indonesia,Pro,2025-10-03T16:49:32Z,2025-10-07T03:40:23Z,197.19,True,CloudBridge,Data Analyst
+user_117,user_117@momentum.io,User117,Putra,Indonesia,Enterprise,2025-10-01T12:38:18Z,2025-10-21T19:22:21Z,451.74,True,InnoSoft,Marketer
+user_118,user_118@momentum.io,User118,Tan,Indonesia,Free,2025-10-03T15:25:29Z,2025-10-07T19:10:00Z,302.81,True,DataEdge,CX Specialist
+user_119,user_119@momentum.io,User119,Lim,Singapore,Free,2025-10-06T23:04:34Z,2025-10-27T07:51:54Z,929.01,True,CloudBridge,Data Analyst
+user_120,user_120@momentum.io,User120,Tan,Indonesia,Pro,2025-10-04T12:01:00Z,2025-10-15T15:59:44Z,896.37,False,DataEdge,Product Manager
+user_121,user_121@momentum.io,User121,Wijaya,Singapore,Enterprise,2025-10-02T09:31:03Z,2025-10-03T19:14:40Z,777.46,False,TechSpark,Data Analyst
+user_122,user_122@momentum.io,User122,Wijaya,Indonesia,Pro,2025-10-02T23:16:40Z,2025-10-28T01:42:49Z,247.73,True,DataEdge,Data Analyst
+user_123,user_123@momentum.io,User123,Wijaya,Indonesia,Enterprise,2025-10-06T06:24:01Z,2025-10-06T15:47:49Z,384.91,True,Momentum,Marketer
+user_124,user_124@momentum.io,User124,Lim,Indonesia,Enterprise,2025-10-03T19:04:12Z,2025-10-05T03:41:09Z,776.21,True,DataEdge,Data Analyst
+user_125,user_125@momentum.io,User125,Lim,Singapore,Enterprise,2025-10-08T10:12:59Z,2025-10-26T14:48:34Z,562.4,False,TechSpark,Marketer
+user_126,user_126@momentum.io,User126,Putra,Indonesia,Free,2025-10-07T09:34:00Z,2025-10-16T12:24:33Z,481.12,False,CloudBridge,Product Manager
+user_127,user_127@momentum.io,User127,Tan,Singapore,Enterprise,2025-10-01T10:01:34Z,2025-10-24T08:51:09Z,938.66,False,CloudBridge,Engineer
+user_128,user_128@momentum.io,User128,Lim,Singapore,Pro,2025-10-01T08:50:46Z,2025-10-14T01:26:45Z,445.5,False,TechSpark,Product Manager
+user_129,user_129@momentum.io,User129,Lim,Indonesia,Enterprise,2025-10-07T13:26:44Z,2025-10-18T19:09:47Z,461.41,False,DataEdge,Marketer
+user_130,user_130@momentum.io,User130,Lim,Indonesia,Free,2025-10-04T09:05:27Z,2025-10-14T17:02:49Z,719.08,True,Momentum,Product Manager
+user_131,user_131@momentum.io,User131,Wijaya,Singapore,Free,2025-10-06T20:10:44Z,2025-10-16T21:16:48Z,1030.36,True,DataEdge,Data Analyst
+user_132,user_132@momentum.io,User132,Wijaya,Singapore,Enterprise,2025-10-04T22:15:14Z,2025-10-25T00:38:26Z,300.7,True,Momentum,CX Specialist
+user_133,user_133@momentum.io,User133,Tan,Singapore,Free,2025-10-05T21:17:49Z,2025-10-19T15:44:07Z,600.4,True,CloudBridge,Data Analyst
+user_134,user_134@momentum.io,User134,Putra,Indonesia,Pro,2025-10-05T14:53:13Z,2025-10-20T11:28:19Z,1079.17,False,InnoSoft,Engineer
+user_135,user_135@momentum.io,User135,Tan,Indonesia,Free,2025-10-06T12:08:32Z,2025-10-21T00:40:31Z,970.2,False,CloudBridge,Marketer
+user_136,user_136@momentum.io,User136,Tan,Singapore,Pro,2025-10-07T15:04:37Z,2025-10-11T16:12:20Z,468.48,False,TechSpark,Engineer
+user_137,user_137@momentum.io,User137,Lim,Indonesia,Pro,2025-10-04T13:56:50Z,2025-10-22T11:12:22Z,609.47,False,DataEdge,Engineer
+user_138,user_138@momentum.io,User138,Wijaya,Indonesia,Free,2025-10-03T12:43:01Z,2025-10-13T00:24:26Z,166.14,True,CloudBridge,Product Manager
+user_139,user_139@momentum.io,User139,Putra,Singapore,Pro,2025-10-06T07:26:50Z,2025-10-22T03:04:56Z,951.49,False,CloudBridge,Data Analyst
+user_140,user_140@momentum.io,User140,Putra,Indonesia,Pro,2025-10-05T21:40:55Z,2025-10-14T05:19:49Z,420.44,False,CloudBridge,Marketer
+user_141,user_141@momentum.io,User141,Putra,Indonesia,Pro,2025-10-07T20:57:50Z,2025-10-15T05:57:52Z,1039.3,False,DataEdge,Marketer
+user_142,user_142@momentum.io,User142,Lim,Indonesia,Free,2025-10-02T03:49:09Z,2025-10-27T08:36:01Z,596.19,True,DataEdge,CX Specialist
+user_143,user_143@momentum.io,User143,Wijaya,Indonesia,Enterprise,2025-10-07T10:37:13Z,2025-10-21T13:08:45Z,830.57,True,TechSpark,Engineer
+user_144,user_144@momentum.io,User144,Wijaya,Indonesia,Free,2025-10-02T18:17:48Z,2025-10-27T07:03:21Z,908.19,True,InnoSoft,Engineer
+user_145,user_145@momentum.io,User145,Lim,Indonesia,Enterprise,2025-10-03T15:59:04Z,2025-10-22T22:14:32Z,1089.65,True,Momentum,Marketer
+user_146,user_146@momentum.io,User146,Lim,Singapore,Enterprise,2025-10-05T16:49:22Z,2025-10-08T22:33:38Z,908.24,True,TechSpark,Data Analyst
+user_147,user_147@momentum.io,User147,Lim,Singapore,Free,2025-10-05T23:06:52Z,2025-10-11T14:13:49Z,217.41,False,TechSpark,Marketer
+user_148,user_148@momentum.io,User148,Sari,Indonesia,Pro,2025-10-02T09:06:35Z,2025-10-21T22:20:32Z,653.26,True,DataEdge,Data Analyst
+user_149,user_149@momentum.io,User149,Putra,Indonesia,Enterprise,2025-10-06T21:21:53Z,2025-10-18T19:42:20Z,362.71,False,Momentum,Product Manager
+user_150,user_150@momentum.io,User150,Lim,Singapore,Pro,2025-10-07T23:01:07Z,2025-10-14T05:14:11Z,942.8,True,TechSpark,Product Manager
+user_151,user_151@momentum.io,User151,Putra,Singapore,Pro,2025-10-05T10:44:34Z,2025-10-18T12:44:38Z,996.69,True,TechSpark,Engineer
+user_152,user_152@momentum.io,User152,Tan,Indonesia,Enterprise,2025-10-04T07:03:53Z,2025-10-12T12:01:11Z,643.05,True,CloudBridge,Product Manager
+user_153,user_153@momentum.io,User153,Tan,Indonesia,Pro,2025-10-06T00:01:22Z,2025-10-16T16:40:04Z,704.03,True,CloudBridge,Product Manager
+user_154,user_154@momentum.io,User154,Tan,Singapore,Free,2025-10-08T07:03:07Z,2025-10-18T18:13:38Z,732.49,True,DataEdge,Product Manager
+user_155,user_155@momentum.io,User155,Wijaya,Indonesia,Free,2025-10-01T19:21:36Z,2025-10-23T02:40:49Z,369.87,False,Momentum,Product Manager
+user_156,user_156@momentum.io,User156,Lim,Singapore,Enterprise,2025-10-03T05:50:27Z,2025-10-18T01:23:33Z,448.21,False,InnoSoft,Product Manager
+user_157,user_157@momentum.io,User157,Lim,Singapore,Free,2025-10-02T22:36:19Z,2025-10-10T00:15:14Z,1171.76,True,TechSpark,Product Manager
+user_158,user_158@momentum.io,User158,Lim,Singapore,Enterprise,2025-10-07T08:33:03Z,2025-10-15T07:07:01Z,960.41,True,DataEdge,Product Manager
+user_159,user_159@momentum.io,User159,Tan,Singapore,Free,2025-10-04T06:59:08Z,2025-10-28T19:05:48Z,971.49,True,TechSpark,Engineer
+user_160,user_160@momentum.io,User160,Tan,Singapore,Free,2025-10-02T04:07:52Z,2025-10-17T06:06:04Z,286.82,True,CloudBridge,Product Manager
+user_161,user_161@momentum.io,User161,Sari,Singapore,Enterprise,2025-10-04T14:07:01Z,2025-10-09T15:58:16Z,524.09,True,Momentum,Product Manager
+user_162,user_162@momentum.io,User162,Tan,Indonesia,Free,2025-10-01T23:58:30Z,2025-10-22T16:50:57Z,1188.28,True,TechSpark,Engineer
+user_163,user_163@momentum.io,User163,Sari,Singapore,Enterprise,2025-10-04T14:05:23Z,2025-10-05T22:39:32Z,761.22,False,Momentum,Product Manager
+user_164,user_164@momentum.io,User164,Sari,Indonesia,Pro,2025-10-01T09:57:31Z,2025-10-09T15:48:30Z,105.49,False,CloudBridge,Data Analyst
+user_165,user_165@momentum.io,User165,Lim,Singapore,Pro,2025-10-04T03:11:23Z,2025-10-17T09:29:51Z,711.33,True,DataEdge,Marketer
+user_166,user_166@momentum.io,User166,Sari,Indonesia,Pro,2025-10-05T15:27:41Z,2025-10-13T04:30:48Z,663.91,True,DataEdge,Data Analyst
+user_167,user_167@momentum.io,User167,Tan,Indonesia,Free,2025-10-07T13:33:48Z,2025-10-17T06:50:25Z,413.85,False,Momentum,CX Specialist
+user_168,user_168@momentum.io,User168,Wijaya,Indonesia,Enterprise,2025-10-01T06:06:16Z,2025-10-20T05:56:35Z,29.74,True,Momentum,Engineer
+user_169,user_169@momentum.io,User169,Wijaya,Singapore,Pro,2025-10-02T01:47:58Z,2025-10-09T08:14:24Z,110.05,True,CloudBridge,Product Manager
+user_170,user_170@momentum.io,User170,Tan,Singapore,Free,2025-10-01T23:25:43Z,2025-10-19T13:46:58Z,118.15,True,Momentum,CX Specialist
+user_171,user_171@momentum.io,User171,Tan,Singapore,Pro,2025-10-02T00:55:53Z,2025-10-22T21:08:56Z,602.25,False,TechSpark,Product Manager
+user_172,user_172@momentum.io,User172,Wijaya,Indonesia,Pro,2025-10-01T07:45:30Z,2025-10-08T18:29:59Z,881.95,False,InnoSoft,Marketer
+user_173,user_173@momentum.io,User173,Lim,Indonesia,Free,2025-10-08T12:09:29Z,2025-10-08T16:10:27Z,688.48,True,TechSpark,Marketer
+user_174,user_174@momentum.io,User174,Putra,Indonesia,Pro,2025-10-03T10:25:38Z,2025-10-19T22:27:21Z,982.03,True,TechSpark,CX Specialist
+user_175,user_175@momentum.io,User175,Putra,Indonesia,Free,2025-10-03T20:16:12Z,2025-10-23T14:03:32Z,499.36,False,DataEdge,Marketer
+user_176,user_176@momentum.io,User176,Wijaya,Indonesia,Enterprise,2025-10-07T19:09:51Z,2025-10-18T18:38:17Z,695.19,True,DataEdge,Data Analyst
+user_177,user_177@momentum.io,User177,Putra,Singapore,Pro,2025-10-01T13:46:20Z,2025-10-10T01:27:25Z,804.18,False,Momentum,Engineer
+user_178,user_178@momentum.io,User178,Tan,Singapore,Free,2025-10-04T13:51:45Z,2025-10-24T11:20:06Z,654.17,True,DataEdge,Product Manager
+user_179,user_179@momentum.io,User179,Putra,Indonesia,Enterprise,2025-10-08T19:49:08Z,2025-10-16T12:57:44Z,345.96,True,Momentum,CX Specialist
+user_180,user_180@momentum.io,User180,Wijaya,Indonesia,Pro,2025-10-07T16:45:18Z,2025-10-11T05:42:31Z,477.28,True,InnoSoft,Product Manager
+user_181,user_181@momentum.io,User181,Sari,Singapore,Enterprise,2025-10-07T23:10:34Z,2025-10-20T23:16:35Z,690.28,False,CloudBridge,Marketer
+user_182,user_182@momentum.io,User182,Putra,Singapore,Free,2025-10-03T06:15:21Z,2025-10-05T09:54:54Z,402.65,False,DataEdge,Engineer
+user_183,user_183@momentum.io,User183,Lim,Singapore,Pro,2025-10-01T13:47:12Z,2025-10-17T08:31:36Z,1011.61,True,Momentum,Marketer
+user_184,user_184@momentum.io,User184,Tan,Indonesia,Pro,2025-10-05T20:01:22Z,2025-10-14T14:47:08Z,638.23,False,InnoSoft,CX Specialist
+user_185,user_185@momentum.io,User185,Sari,Singapore,Pro,2025-10-06T23:56:51Z,2025-10-19T19:29:15Z,186.95,True,InnoSoft,CX Specialist
+user_186,user_186@momentum.io,User186,Putra,Singapore,Pro,2025-10-05T19:19:17Z,2025-10-20T14:15:12Z,296.47,True,DataEdge,Engineer
+user_187,user_187@momentum.io,User187,Wijaya,Indonesia,Pro,2025-10-07T08:47:21Z,2025-10-14T14:22:36Z,232.67,False,InnoSoft,Marketer
+user_188,user_188@momentum.io,User188,Wijaya,Indonesia,Free,2025-10-04T15:59:20Z,2025-10-28T00:17:59Z,693.7,True,Momentum,CX Specialist
+user_189,user_189@momentum.io,User189,Putra,Indonesia,Free,2025-10-05T03:59:11Z,2025-10-05T11:38:00Z,43.7,True,TechSpark,Data Analyst
+user_190,user_190@momentum.io,User190,Tan,Indonesia,Free,2025-10-06T22:18:26Z,2025-10-27T06:30:31Z,1191.55,False,InnoSoft,Product Manager
+user_191,user_191@momentum.io,User191,Putra,Indonesia,Pro,2025-10-05T06:17:56Z,2025-10-24T17:04:49Z,1171.95,True,TechSpark,CX Specialist
+user_192,user_192@momentum.io,User192,Putra,Singapore,Free,2025-10-01T13:39:54Z,2025-10-14T07:05:22Z,697.42,False,Momentum,Product Manager
+user_193,user_193@momentum.io,User193,Lim,Indonesia,Pro,2025-10-01T10:18:22Z,2025-10-15T04:40:51Z,930.01,True,TechSpark,Data Analyst
+user_194,user_194@momentum.io,User194,Lim,Indonesia,Pro,2025-10-08T02:57:34Z,2025-10-08T23:07:09Z,188.48,True,InnoSoft,Data Analyst
+user_195,user_195@momentum.io,User195,Tan,Singapore,Pro,2025-10-03T23:51:32Z,2025-10-21T12:46:39Z,1120.81,True,CloudBridge,Marketer
+user_196,user_196@momentum.io,User196,Sari,Indonesia,Pro,2025-10-06T03:52:27Z,2025-10-09T09:25:51Z,1053.57,True,InnoSoft,Product Manager
+user_197,user_197@momentum.io,User197,Putra,Singapore,Pro,2025-10-07T20:59:55Z,2025-10-11T17:25:48Z,664.89,False,TechSpark,CX Specialist
+user_198,user_198@momentum.io,User198,Putra,Singapore,Free,2025-10-07T19:12:05Z,2025-10-08T13:31:30Z,125.99,False,DataEdge,CX Specialist
+user_199,user_199@momentum.io,User199,Sari,Indonesia,Free,2025-10-01T21:23:54Z,2025-10-12T22:25:56Z,436.32,True,TechSpark,Product Manager
+user_200,user_200@momentum.io,User200,Tan,Indonesia,Free,2025-10-05T21:11:21Z,2025-10-26T01:09:02Z,1108.94,False,CloudBridge,CX Specialist
+user_201,user_201@momentum.io,User201,Sari,Indonesia,Free,2025-10-04T09:21:24Z,2025-10-26T13:07:20Z,11.04,False,TechSpark,CX Specialist
+user_202,user_202@momentum.io,User202,Wijaya,Indonesia,Free,2025-10-05T09:01:03Z,2025-10-27T15:18:01Z,1016.03,False,DataEdge,Product Manager
+user_203,user_203@momentum.io,User203,Tan,Indonesia,Enterprise,2025-10-01T16:32:38Z,2025-10-23T04:28:57Z,913.78,True,InnoSoft,Product Manager
+user_204,user_204@momentum.io,User204,Sari,Singapore,Free,2025-10-08T12:22:32Z,2025-10-26T02:48:12Z,1099.13,True,DataEdge,Product Manager
+user_205,user_205@momentum.io,User205,Tan,Indonesia,Free,2025-10-04T21:09:20Z,2025-10-08T18:56:11Z,432.5,False,CloudBridge,CX Specialist
+user_206,user_206@momentum.io,User206,Sari,Singapore,Pro,2025-10-07T22:21:52Z,2025-10-09T03:23:09Z,355.45,False,TechSpark,Data Analyst
+user_207,user_207@momentum.io,User207,Putra,Indonesia,Pro,2025-10-03T18:24:51Z,2025-10-04T16:09:49Z,449.09,False,CloudBridge,Product Manager
+user_208,user_208@momentum.io,User208,Wijaya,Indonesia,Enterprise,2025-10-06T00:05:50Z,2025-10-07T06:58:26Z,701.38,True,TechSpark,Engineer
+user_209,user_209@momentum.io,User209,Wijaya,Singapore,Enterprise,2025-10-01T20:43:59Z,2025-10-22T16:44:25Z,716.54,True,InnoSoft,Marketer
+user_210,user_210@momentum.io,User210,Sari,Indonesia,Pro,2025-10-07T20:02:53Z,2025-10-13T21:42:20Z,199.6,False,CloudBridge,Product Manager
+user_211,user_211@momentum.io,User211,Lim,Indonesia,Free,2025-10-03T13:32:16Z,2025-10-14T12:14:47Z,1164.21,False,CloudBridge,Marketer
+user_212,user_212@momentum.io,User212,Wijaya,Indonesia,Free,2025-10-08T23:39:26Z,2025-10-12T01:23:52Z,1105.29,True,CloudBridge,Data Analyst
+user_213,user_213@momentum.io,User213,Tan,Indonesia,Pro,2025-10-08T01:33:37Z,2025-10-10T23:55:44Z,857.09,True,CloudBridge,Product Manager
+user_214,user_214@momentum.io,User214,Lim,Singapore,Pro,2025-10-08T13:49:07Z,2025-10-18T03:09:16Z,263.68,False,CloudBridge,Data Analyst
+user_215,user_215@momentum.io,User215,Tan,Singapore,Enterprise,2025-10-02T15:26:36Z,2025-10-04T07:59:14Z,905.93,True,TechSpark,Marketer
+user_216,user_216@momentum.io,User216,Tan,Singapore,Enterprise,2025-10-02T20:41:57Z,2025-10-16T19:13:44Z,1112.77,True,CloudBridge,Data Analyst
+user_217,user_217@momentum.io,User217,Tan,Singapore,Enterprise,2025-10-02T03:06:45Z,2025-10-21T11:23:19Z,494.58,False,InnoSoft,Engineer
+user_218,user_218@momentum.io,User218,Wijaya,Indonesia,Pro,2025-10-06T08:08:45Z,2025-10-15T17:06:26Z,281.55,False,CloudBridge,Product Manager
+user_219,user_219@momentum.io,User219,Sari,Indonesia,Enterprise,2025-10-07T05:42:28Z,2025-10-22T14:48:43Z,773.85,True,InnoSoft,Data Analyst
+user_220,user_220@momentum.io,User220,Wijaya,Indonesia,Free,2025-10-01T18:28:17Z,2025-10-08T06:44:31Z,360.23,True,InnoSoft,CX Specialist
+user_221,user_221@momentum.io,User221,Tan,Indonesia,Free,2025-10-02T12:15:52Z,2025-10-18T15:28:16Z,1058.35,True,InnoSoft,Marketer
+user_222,user_222@momentum.io,User222,Putra,Singapore,Pro,2025-10-05T16:40:54Z,2025-10-07T03:51:13Z,309.94,False,InnoSoft,Product Manager
+user_223,user_223@momentum.io,User223,Lim,Indonesia,Free,2025-10-06T01:50:59Z,2025-10-26T21:40:11Z,514.83,True,DataEdge,Engineer
+user_224,user_224@momentum.io,User224,Putra,Indonesia,Enterprise,2025-10-08T04:48:25Z,2025-10-11T15:59:51Z,306.55,False,CloudBridge,Data Analyst
+user_225,user_225@momentum.io,User225,Wijaya,Indonesia,Enterprise,2025-10-04T03:31:08Z,2025-10-12T14:12:24Z,20.16,False,CloudBridge,Marketer
+user_226,user_226@momentum.io,User226,Putra,Singapore,Pro,2025-10-04T10:28:15Z,2025-10-13T12:21:58Z,735.36,False,TechSpark,Product Manager
+user_227,user_227@momentum.io,User227,Lim,Indonesia,Free,2025-10-05T19:46:40Z,2025-10-10T12:25:07Z,21.95,False,Momentum,Engineer
+user_228,user_228@momentum.io,User228,Putra,Indonesia,Enterprise,2025-10-02T02:51:24Z,2025-10-05T13:47:12Z,660.08,False,DataEdge,Engineer
+user_229,user_229@momentum.io,User229,Wijaya,Singapore,Pro,2025-10-08T15:20:39Z,2025-10-15T13:35:05Z,934.54,False,DataEdge,Marketer
+user_230,user_230@momentum.io,User230,Wijaya,Singapore,Free,2025-10-05T22:27:35Z,2025-10-25T22:46:10Z,251.6,True,InnoSoft,Product Manager
+user_231,user_231@momentum.io,User231,Sari,Indonesia,Pro,2025-10-05T07:50:59Z,2025-10-18T14:03:33Z,438.16,True,DataEdge,Product Manager
+user_232,user_232@momentum.io,User232,Sari,Singapore,Free,2025-10-06T13:23:04Z,2025-10-11T21:42:30Z,1054.84,False,DataEdge,Marketer
+user_233,user_233@momentum.io,User233,Putra,Indonesia,Pro,2025-10-08T16:35:11Z,2025-10-19T20:54:02Z,1192.8,True,DataEdge,CX Specialist
+user_234,user_234@momentum.io,User234,Lim,Singapore,Free,2025-10-07T13:16:38Z,2025-10-11T23:26:43Z,854.45,False,DataEdge,CX Specialist
+user_235,user_235@momentum.io,User235,Wijaya,Singapore,Enterprise,2025-10-02T17:14:53Z,2025-10-21T19:04:07Z,251.84,False,Momentum,Product Manager
+user_236,user_236@momentum.io,User236,Putra,Singapore,Free,2025-10-05T00:09:37Z,2025-10-25T12:47:35Z,84.35,False,TechSpark,Engineer
+user_237,user_237@momentum.io,User237,Lim,Indonesia,Pro,2025-10-07T19:12:44Z,2025-10-10T22:27:56Z,293.36,True,DataEdge,Engineer
+user_238,user_238@momentum.io,User238,Sari,Indonesia,Free,2025-10-06T06:19:54Z,2025-10-11T16:50:22Z,216.66,False,DataEdge,Engineer
+user_239,user_239@momentum.io,User239,Lim,Indonesia,Free,2025-10-07T12:04:05Z,2025-10-15T07:28:56Z,941.88,False,CloudBridge,Data Analyst
+user_240,user_240@momentum.io,User240,Lim,Indonesia,Free,2025-10-07T00:39:03Z,2025-10-22T01:28:00Z,795.62,False,DataEdge,Engineer
+user_241,user_241@momentum.io,User241,Lim,Indonesia,Pro,2025-10-04T19:42:22Z,2025-10-06T08:38:49Z,735.41,False,InnoSoft,CX Specialist
+user_242,user_242@momentum.io,User242,Tan,Indonesia,Free,2025-10-07T07:14:39Z,2025-10-10T13:34:23Z,508.86,False,Momentum,Product Manager
+user_243,user_243@momentum.io,User243,Tan,Singapore,Pro,2025-10-02T21:52:48Z,2025-10-09T19:55:41Z,353.45,True,CloudBridge,Data Analyst
+user_244,user_244@momentum.io,User244,Lim,Indonesia,Enterprise,2025-10-08T12:58:43Z,2025-10-19T11:51:33Z,89.87,False,TechSpark,Engineer
+user_245,user_245@momentum.io,User245,Lim,Singapore,Enterprise,2025-10-08T17:30:45Z,2025-10-21T23:33:28Z,452.01,False,DataEdge,Engineer
+user_246,user_246@momentum.io,User246,Wijaya,Indonesia,Free,2025-10-08T01:07:13Z,2025-10-17T14:35:37Z,1018.08,True,Momentum,Data Analyst
+user_247,user_247@momentum.io,User247,Tan,Singapore,Enterprise,2025-10-02T09:37:49Z,2025-10-26T21:39:25Z,438.68,False,TechSpark,Data Analyst
+user_248,user_248@momentum.io,User248,Sari,Indonesia,Free,2025-10-06T05:39:51Z,2025-10-18T19:27:54Z,219.58,False,InnoSoft,Marketer
+user_249,user_249@momentum.io,User249,Putra,Singapore,Free,2025-10-08T21:00:58Z,2025-10-25T10:19:52Z,946.69,True,DataEdge,Marketer
+user_250,user_250@momentum.io,User250,Tan,Singapore,Pro,2025-10-01T06:36:21Z,2025-10-04T08:47:36Z,635.18,False,DataEdge,Marketer
+user_251,user_251@momentum.io,User251,Putra,Singapore,Pro,2025-10-02T23:19:21Z,2025-10-08T21:56:22Z,1199.09,False,InnoSoft,Marketer
+user_252,user_252@momentum.io,User252,Sari,Indonesia,Pro,2025-10-05T17:47:33Z,2025-10-19T09:21:26Z,993.09,False,InnoSoft,Marketer
+user_253,user_253@momentum.io,User253,Lim,Indonesia,Enterprise,2025-10-05T11:13:34Z,2025-10-11T19:31:51Z,905.66,False,DataEdge,Engineer
+user_254,user_254@momentum.io,User254,Putra,Singapore,Free,2025-10-08T08:36:11Z,2025-10-26T06:48:02Z,853.87,True,InnoSoft,Data Analyst
+user_255,user_255@momentum.io,User255,Sari,Singapore,Free,2025-10-06T05:47:50Z,2025-10-15T17:39:29Z,987.26,False,CloudBridge,Engineer
+user_256,user_256@momentum.io,User256,Putra,Singapore,Enterprise,2025-10-08T19:00:11Z,2025-10-21T07:23:25Z,1187.72,False,DataEdge,Engineer
+user_257,user_257@momentum.io,User257,Wijaya,Indonesia,Enterprise,2025-10-06T18:39:24Z,2025-10-27T07:11:41Z,1063.86,True,CloudBridge,Product Manager
+user_258,user_258@momentum.io,User258,Lim,Indonesia,Free,2025-10-08T04:25:24Z,2025-10-08T11:27:28Z,254.35,False,Momentum,CX Specialist
+user_259,user_259@momentum.io,User259,Lim,Singapore,Enterprise,2025-10-04T07:16:47Z,2025-10-10T01:54:33Z,322.48,True,Momentum,Engineer
+user_260,user_260@momentum.io,User260,Sari,Singapore,Enterprise,2025-10-08T15:33:30Z,2025-10-17T16:11:32Z,270.51,False,DataEdge,CX Specialist
+user_261,user_261@momentum.io,User261,Putra,Indonesia,Enterprise,2025-10-04T12:47:16Z,2025-10-17T06:56:21Z,620.22,False,DataEdge,Product Manager
+user_262,user_262@momentum.io,User262,Wijaya,Singapore,Enterprise,2025-10-06T01:17:26Z,2025-10-06T16:53:52Z,969.65,True,DataEdge,Product Manager
+user_263,user_263@momentum.io,User263,Putra,Indonesia,Pro,2025-10-01T21:42:41Z,2025-10-25T07:05:58Z,500.55,True,TechSpark,CX Specialist
+user_264,user_264@momentum.io,User264,Tan,Indonesia,Pro,2025-10-07T04:58:28Z,2025-10-10T18:07:15Z,728.41,True,DataEdge,Data Analyst
+user_265,user_265@momentum.io,User265,Tan,Singapore,Pro,2025-10-02T15:09:35Z,2025-10-14T08:27:40Z,121.39,True,InnoSoft,Marketer
+user_266,user_266@momentum.io,User266,Putra,Singapore,Pro,2025-10-07T04:49:27Z,2025-10-27T01:50:33Z,636.92,False,TechSpark,Engineer
+user_267,user_267@momentum.io,User267,Lim,Indonesia,Free,2025-10-06T09:35:30Z,2025-10-20T17:21:25Z,592.75,True,CloudBridge,Marketer
+user_268,user_268@momentum.io,User268,Tan,Indonesia,Pro,2025-10-07T06:59:44Z,2025-10-20T15:04:05Z,335.08,True,DataEdge,Product Manager
+user_269,user_269@momentum.io,User269,Lim,Indonesia,Free,2025-10-08T12:50:10Z,2025-10-09T13:20:20Z,1185.5,True,TechSpark,Product Manager
+user_270,user_270@momentum.io,User270,Wijaya,Singapore,Free,2025-10-07T17:30:05Z,2025-10-10T22:42:22Z,486.54,True,DataEdge,Data Analyst
+user_271,user_271@momentum.io,User271,Wijaya,Singapore,Free,2025-10-01T17:02:40Z,2025-10-28T10:36:57Z,631.55,True,TechSpark,Marketer
+user_272,user_272@momentum.io,User272,Putra,Singapore,Enterprise,2025-10-03T00:24:15Z,2025-10-26T19:31:54Z,514.25,False,CloudBridge,CX Specialist
+user_273,user_273@momentum.io,User273,Lim,Indonesia,Enterprise,2025-10-07T16:05:52Z,2025-10-20T18:19:45Z,526.83,False,InnoSoft,Engineer
+user_274,user_274@momentum.io,User274,Putra,Singapore,Free,2025-10-01T08:13:29Z,2025-10-16T01:58:53Z,42.66,False,Momentum,Data Analyst
+user_275,user_275@momentum.io,User275,Lim,Singapore,Free,2025-10-03T05:57:05Z,2025-10-28T01:09:18Z,1131.75,True,CloudBridge,CX Specialist
+user_276,user_276@momentum.io,User276,Sari,Singapore,Enterprise,2025-10-03T01:24:47Z,2025-10-19T10:29:25Z,754.03,False,CloudBridge,Product Manager
+user_277,user_277@momentum.io,User277,Sari,Indonesia,Enterprise,2025-10-08T02:31:48Z,2025-10-27T11:12:22Z,381.26,False,DataEdge,Product Manager
+user_278,user_278@momentum.io,User278,Wijaya,Singapore,Free,2025-10-03T16:43:27Z,2025-10-27T01:27:44Z,87.64,False,TechSpark,Product Manager
+user_279,user_279@momentum.io,User279,Wijaya,Indonesia,Free,2025-10-05T16:31:25Z,2025-10-14T00:14:32Z,85.23,True,DataEdge,Product Manager
+user_280,user_280@momentum.io,User280,Sari,Singapore,Enterprise,2025-10-08T07:26:56Z,2025-10-23T13:51:19Z,541.11,True,InnoSoft,Data Analyst
+user_281,user_281@momentum.io,User281,Tan,Indonesia,Enterprise,2025-10-06T09:50:00Z,2025-10-08T05:37:54Z,802.44,False,DataEdge,Product Manager
+user_282,user_282@momentum.io,User282,Tan,Indonesia,Free,2025-10-01T12:34:27Z,2025-10-20T14:18:25Z,577.83,True,DataEdge,CX Specialist
+user_283,user_283@momentum.io,User283,Wijaya,Indonesia,Free,2025-10-07T20:29:56Z,2025-10-13T11:06:57Z,448.7,False,TechSpark,Product Manager
+user_284,user_284@momentum.io,User284,Putra,Indonesia,Enterprise,2025-10-05T08:45:52Z,2025-10-24T06:59:24Z,637.29,True,InnoSoft,Engineer
+user_285,user_285@momentum.io,User285,Sari,Indonesia,Free,2025-10-07T16:03:39Z,2025-10-26T07:47:49Z,963.73,True,DataEdge,Marketer
+user_286,user_286@momentum.io,User286,Sari,Indonesia,Enterprise,2025-10-03T19:04:44Z,2025-10-26T14:41:58Z,933.89,False,CloudBridge,Engineer
+user_287,user_287@momentum.io,User287,Sari,Singapore,Pro,2025-10-05T14:25:26Z,2025-10-23T18:43:52Z,156.73,True,DataEdge,Product Manager
+user_288,user_288@momentum.io,User288,Wijaya,Singapore,Free,2025-10-03T22:02:18Z,2025-10-18T02:28:08Z,499.29,True,TechSpark,Marketer
+user_289,user_289@momentum.io,User289,Wijaya,Indonesia,Free,2025-10-03T22:57:05Z,2025-10-08T13:48:26Z,894.31,True,InnoSoft,Data Analyst
+user_290,user_290@momentum.io,User290,Putra,Singapore,Pro,2025-10-04T12:40:52Z,2025-10-22T07:04:16Z,1071.73,True,InnoSoft,Engineer
+user_291,user_291@momentum.io,User291,Putra,Singapore,Pro,2025-10-08T23:14:21Z,2025-10-25T17:10:08Z,337.85,False,Momentum,Product Manager
+user_292,user_292@momentum.io,User292,Sari,Indonesia,Free,2025-10-02T14:31:29Z,2025-10-09T21:32:18Z,739.08,False,Momentum,Marketer
+user_293,user_293@momentum.io,User293,Putra,Indonesia,Free,2025-10-04T19:59:39Z,2025-10-13T01:16:14Z,250.31,True,DataEdge,Product Manager
+user_294,user_294@momentum.io,User294,Tan,Singapore,Free,2025-10-01T15:19:40Z,2025-10-11T20:33:12Z,905.59,True,CloudBridge,Data Analyst
+user_295,user_295@momentum.io,User295,Tan,Indonesia,Free,2025-10-05T23:38:08Z,2025-10-25T04:55:32Z,727.01,False,Momentum,Data Analyst
+user_296,user_296@momentum.io,User296,Lim,Indonesia,Free,2025-10-08T12:47:37Z,2025-10-27T14:33:06Z,272.42,True,CloudBridge,Engineer
+user_297,user_297@momentum.io,User297,Putra,Indonesia,Enterprise,2025-10-08T07:34:15Z,2025-10-26T19:52:28Z,967.19,False,Momentum,Marketer
+user_298,user_298@momentum.io,User298,Sari,Singapore,Pro,2025-10-07T19:44:17Z,2025-10-18T22:44:40Z,787.51,True,InnoSoft,Data Analyst
+user_299,user_299@momentum.io,User299,Wijaya,Singapore,Enterprise,2025-10-02T05:39:49Z,2025-10-10T19:26:58Z,985.3,True,InnoSoft,CX Specialist
+user_300,user_300@momentum.io,User300,Lim,Singapore,Enterprise,2025-10-04T11:46:23Z,2025-10-18T15:46:00Z,897.67,True,InnoSoft,Marketer
