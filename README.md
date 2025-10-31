@@ -151,3 +151,7 @@ This dataset simulates a unified data model for Momentum’s Product Analytics p
 - Standardized timestamp handling and schema consistency
 Use this as a foundation to test frontend visualizations, segmentation features, or product behavior analysis.
 
+#### 🔗 Link
+- [github](https://github.com/helason7/momentum-data-strategy)
+- [gdrive](https://drive.google.com/drive/folders/1t6KAYc_X4e_ianrbcfEvjnekDoGs28KB)
+- [linkedin](https://www.linkedin.com/in/fhad-saleh-5b4761168/)
